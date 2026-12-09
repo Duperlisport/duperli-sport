@@ -1,0 +1,14 @@
+DUPERLI SPORT — PAQUETE WEB INICIAL
+
+Incluye index.html con formulario adaptable a celular y conexión básica a Supabase mediante Project URL y publishable key.
+
+PRUEBA:
+1. Publica index.html en un hosting HTTPS o ábrelo en un navegador compatible.
+2. En “Configuración técnica”, introduce Project URL y la clave pública sb_publishable_ y pulsa Guardar.
+3. Prueba una solicitud y comprueba Table Editor > bookings.
+
+IMPORTANTE:
+- Nunca uses sb_secret_ ni service_role en el navegador.
+- La política RLS actual solo permite INSERT de solicitudes pendientes; no habilites lectura pública.
+- Esta versión no incluye panel de administrador, comprobantes, validación de disponibilidad contra reservas simultáneas ni confirmación automática de pagos. No usar como sistema final hasta completar esos puntos.
+- La configuración guardada en localStorage solo aplica a ese navegador. Para uso público, la aplicación debe publicarse y conectarse de forma segura.
